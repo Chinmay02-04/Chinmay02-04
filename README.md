@@ -1,3 +1,5 @@
+
+
 # Hi there, I'm Chinmay! 👋
 
 <p align="left">
@@ -11,57 +13,57 @@
     <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
+
 🎓 Computer Science and Engineering (Data Science) Graduate
 
 💻 Aspiring Software Developer | Java | Spring Boot | Python
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 B.Tech graduate in Computer Science and Engineering (Data Science).
-- 💡 Interested in Backend Development and Software Engineering.
-- 🌱 Currently improving my skills in Java, Spring Boot, REST APIs and SQL.
-- 🔭 I enjoy building practical applications and solving problems.
-- 📍 Based in India.
+- Passionate about software development and problem-solving.
+- Interested in Java, Spring Boot, Python, and backend development.
+- Currently improving my programming and technical skills.
+- Enjoy learning new technologies and building practical projects.
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Java, Python
+- **Programming Languages:** Java, Python
 - **Backend:** Spring Boot, REST APIs
-- **Web:** HTML, CSS
+- **Frontend:** HTML, CSS
 - **Database:** MySQL, SQLite
-- **Concepts:** OOP, Data Structures and Algorithms
-- **Tools:** Git, GitHub
+- **Core Concepts:** OOP, Data Structures and Algorithms
+- **Tools:** Git, GitHub, Eclipse, VS Code
 
-## 📌 Projects
+## 🚀 Projects
 
 ### 1. AI-Driven Electronic Health Record Management System
-
-- Developed a healthcare application using Python, Flask and SQLite.
-- Implemented medical report uploads, OCR text extraction and health risk assessment.
+- Developed a web-based application to manage patient medical reports and appointments.
+- Used OCR to extract information from uploaded medical reports.
+- **Technologies:** Python, Flask, SQLite, OCR
 
 ### 2. Alternate Medicine Recommendation System
-
-- Built a recommendation system using Python and Streamlit.
-- Used Cosine Similarity to recommend alternative medicines.
+- Developed a system to recommend alternative medicines using similarity-based techniques.
+- Used TF-IDF and cosine similarity to identify relevant alternatives.
+- **Technologies:** Python, Streamlit, Machine Learning
 
 ### 3. Road Lane Line Detection
-
-- Developed a lane detection system using Python and OpenCV.
-- Applied image processing techniques to detect road lane markings.
+- Developed a computer vision application to detect road lane markings and traffic signals.
+- Used image processing techniques for lane and signal detection.
+- **Technologies:** Python, OpenCV
 
 ### 4. Complaint Management System
-
-- Developed a web application using Java, Spring Boot and MySQL.
-- Implemented REST APIs for complaint management and tracking.
+- Developed an application to manage and track complaints.
+- **Technologies:** Java, Spring Boot, MySQL
 
 ## 📜 Certifications
 
-- Oracle – Advanced Java Programming
-- PCEP – Certified Entry-Level Python Programmer
-- ServiceNow – Certified System Administrator
-- ServiceNow – Certified Application Developer
-- NASSCOM – Python, Data Science, AI and Big Data Training
+- Oracle Advanced Java Programming
+- Python Certified Entry-Level Programmer (PCEP)
+- ServiceNow Certified System Administrator (CSA)
+- ServiceNow Certified Application Developer (CAD)
+- NASSCOM – Python, Data Science, AI and Big Data
 
 ---
 
 ⭐ Thanks for visiting my profile!
+
