@@ -92,6 +92,35 @@
 - ServiceNow Certified Application Developer (CAD)
 - NASSCOM – Python, Data Science, AI and Big Data
 
+
+
+  
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Chinmay02-04&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chinmay02-04&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Chinmay02-04&theme=tokyonight"/>
+</p>
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Chinmay02-04&color=blue&style=flat-square"/>
+</p>
+
+---
+
+⭐ Thanks for visiting my profile!
+
+
+
 ---
 
 ⭐ Thanks for visiting my profile!
