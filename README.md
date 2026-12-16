@@ -25,14 +25,43 @@
 - Currently improving my programming and technical skills.
 - Enjoy learning new technologies and building practical projects.
 
+
+
 ## 🛠️ Technical Skills
 
-- **Programming Languages:** Java, Python
-- **Backend:** Spring Boot, REST APIs
-- **Frontend:** HTML, CSS
-- **Database:** MySQL, SQLite
-- **Core Concepts:** OOP, Data Structures and Algorithms
-- **Tools:** Git, GitHub, Eclipse, VS Code
+**Programming Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-orange?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-blue?style=flat-square&logo=python&logoColor=white"/>
+</p>
+
+**Frameworks & Web Technologies**
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</p>
+
+**Databases & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+**Core Concepts**
+
+<p>
+  <img src="https://img.shields.io/badge/OOP-555555?style=flat-square"/>
+  <img src="https://img.shields.io/badge/DSA-8A2BE2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square"/>
+</p>
+
+
 
 ## 🚀 Projects
 
