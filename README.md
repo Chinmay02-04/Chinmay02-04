@@ -25,8 +25,6 @@
 - Currently improving my programming and technical skills.
 - Enjoy learning new technologies and building practical projects.
 
-
-
 ## 🛠️ Technical Skills
 
 **Programming Languages**
@@ -61,26 +59,28 @@
   <img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square"/>
 </p>
 
-
-
 ## 🚀 Projects
 
-### 1. AI-Driven Electronic Health Record Management System
+### 1. AI-Driven Electronic Health Record Management System | [View Project →](https://github.com/Chinmay02-04/AI_EHR_System)
+
 - Developed a web-based application to manage patient medical reports and appointments.
 - Used OCR to extract information from uploaded medical reports.
 - **Technologies:** Python, Flask, SQLite, OCR
 
-### 2. Alternate Medicine Recommendation System
+### 2. Alternate Medicine Recommendation System | [View Project →](https://github.com/Chinmay02-04/Alternate-Medicine-Recommendation-System)
+
 - Developed a system to recommend alternative medicines using similarity-based techniques.
 - Used TF-IDF and cosine similarity to identify relevant alternatives.
 - **Technologies:** Python, Streamlit, Machine Learning
 
-### 3. Road Lane Line Detection
+### 3. Road Lane Line Detection | [View Project →](https://github.com/Chinmay02-04/Road-Lane-Line-Detection)
+
 - Developed a computer vision application to detect road lane markings and traffic signals.
 - Used image processing techniques for lane and signal detection.
 - **Technologies:** Python, OpenCV
 
 ### 4. Complaint Management System
+
 - Developed an application to manage and track complaints.
 - **Technologies:** Java, Spring Boot, MySQL
 
