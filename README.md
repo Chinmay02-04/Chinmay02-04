@@ -1,8 +1,10 @@
 
 
-# Hi there, I'm Chinmay! 👋
 
-<p align="left">
+
+<h1 align="center">Hi there, I'm Chinmay! 👋</h1>
+
+<p align="center">
   <a href="https://linkedin.com/in/bandla-chinmay">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -13,6 +15,8 @@
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
+
+
 
 🎓 Computer Science and Engineering (Data Science) Graduate
 
