@@ -109,19 +109,7 @@
   <img src="https://streak-stats.demolab.com?user=Chinmay02-04&theme=tokyonight"/>
 </p>
 
-## 👀 Profile Visitors
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Chinmay02-04&color=blue&style=flat-square"/>
-</p>
-
----
-
-⭐ Thanks for visiting my profile!
-
-
-
----
 
 ⭐ Thanks for visiting my profile!
 
