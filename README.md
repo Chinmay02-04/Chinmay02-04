@@ -12,7 +12,7 @@
   </a>
 </p>
 
-🎓 Computer Science and Engineering (Data Science) Graduate
+🎓 Computer Science and Engineering (Data Science) Graduate 
 
 💻 Aspiring Software Developer | Java | Spring Boot | Python
 
