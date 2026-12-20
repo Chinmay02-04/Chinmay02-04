@@ -1,8 +1,4 @@
-
-
-
-
-<h1 align="center">Hi there, I'm Chinmay! 👋</h1>
+# Hi there, I'm Chinmay! 👋
 
 <p align="center">
   <a href="https://linkedin.com/in/bandla-chinmay">
@@ -16,18 +12,20 @@
   </a>
 </p>
 
+<h3 align="center">💡 Turning ideas into code, and code into solutions.</h3>
 
+🎓 **B.Tech – Computer Science and Engineering (Data Science)**  
+🏫 **Geethanjali College of Engineering & Technology, Hyderabad**  
+📅 **2022 – 2026**
 
-🎓 Computer Science and Engineering (Data Science) Graduate
-
-💻 Aspiring Software Developer | Java | Spring Boot | Python
+💻 Aspiring Java Full Stack Developer | Java | Spring Boot | Python | SQL
 
 ## 👨‍💻 About Me
 
-- Passionate about software development and problem-solving.
-- Interested in Java, Spring Boot, Python, and backend development.
-- Currently improving my programming and technical skills.
-- Enjoy learning new technologies and building practical projects.
+- Passionate about software development, logical thinking, and problem-solving.
+- Interested in Java, Spring Boot, backend development, and building real-world applications.
+- Enjoy exploring new technologies and turning creative ideas into practical solutions.
+- Continuously improving my programming skills through hands-on projects and daily coding practice.
 
 ## 🛠️ Technical Skills
 
@@ -44,6 +42,7 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
 </p>
 
 **Databases & Tools**
@@ -79,14 +78,23 @@
 
 ### 3. Road Lane Line Detection | [View Project](https://github.com/Chinmay02-04/Road-Lane-Line-Detection)
 
-- Developed a computer vision application to detect road lane markings and traffic signals.
-- Used image processing techniques for lane and signal detection.
+- Developed a computer vision application to detect road lane markings.
+- Used image processing techniques for lane detection.
 - **Technologies:** Python, OpenCV
 
 ### 4. Complaint Management System
 
 - Developed an application to manage and track complaints.
 - **Technologies:** Java, Spring Boot, MySQL
+
+## 📚 Coding Practice
+
+### [Java Practice](https://github.com/Chinmay02-04/Java-Practice)
+
+- Practising Core Java concepts and Object-Oriented Programming.
+- Solving problems using Arrays, Strings, Constructors, Methods, and Collections.
+- Exploring ArrayList, HashMap, HashSet, and Multithreading.
+- Consistently adding new programs to improve problem-solving skills.
 
 ## 📜 Certifications
 
@@ -95,10 +103,6 @@
 - ServiceNow Certified System Administrator (CSA)
 - ServiceNow Certified Application Developer (CAD)
 - NASSCOM – Python, Data Science, AI and Big Data
-
-
-
-  
 
 ## 📊 GitHub Statistics
 
@@ -113,7 +117,10 @@
   <img src="https://streak-stats.demolab.com?user=Chinmay02-04&theme=tokyonight"/>
 </p>
 
+---
 
-
-⭐ Thanks for visiting my profile!
-
+<p align="center">
+  ⭐ Thanks for visiting my profile! 
+  <br/>
+  <b>Keep Learning. Keep Building. Keep Innovating. 🚀</b>
+</p>
